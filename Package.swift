@@ -13,9 +13,6 @@ let package = Package(
         .executableTarget(
             name: "WorkspaceRestore",
             path: "Sources/WorkspaceRestore",
-            resources: [
-                .process("Resources")
-            ],
             swiftSettings: [
                 .unsafeFlags(["-parse-as-library"])
             ],

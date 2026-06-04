@@ -49,10 +49,10 @@ mkdir -p "$MACOS_DIR" "$RESOURCES_DIR"
 cp "$APP_PATH" "$MACOS_DIR/$APP_NAME"
 
 # 复制 Info.plist
-cp "Sources/WorkspaceRestore/Resources/Info.plist" "$CONTENTS_DIR/"
+cp "Config/Info.plist" "$CONTENTS_DIR/"
 
 # 复制 entitlements
-cp "Sources/WorkspaceRestore/Resources/WorkspaceRestore.entitlements" "$CONTENTS_DIR/"
+cp "Config/WorkspaceRestore.entitlements" "$CONTENTS_DIR/"
 
 # 创建 PkgInfo
 echo "APPL????" > "$CONTENTS_DIR/PkgInfo"
