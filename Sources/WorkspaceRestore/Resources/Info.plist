@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>zh_CN</string>
+    <key>CFBundleDisplayName</key>
+    <string>工作区恢复工具</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>$(PRODUCT_NAME)</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>工作区恢复工具需要控制其他应用来恢复窗口位置和大小。</string>
+    <key>NSAppleScriptEnabled</key>
+    <true/>
+    <key>NSAutomaticallyLocalizedLabels</key>
+    <true/>
+    <key>NSHumanReadableCopyright</key>
+    <string>© 2025 WorkspaceRestore. All rights reserved.</string>
+    <key>NSMainStoryboardFile</key>
+    <string>Main</string>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSSupportsAutomaticTermination</key>
+    <true/>
+    <key>NSSupportsSuddenTermination</key>
+    <true/>
+    <key>NSUserNotificationUsageDescription</key>
+    <string>工作区恢复工具需要发送通知来告知您工作区已保存或恢复完成。</string>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>工作区恢复工具需要访问桌面文件夹来保存和恢复您的工作区状态。</string>
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>工作区恢复工具需要访问文稿文件夹来保存和恢复您的工作区状态。</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>工作区恢复工具需要访问下载文件夹来保存和恢复您的工作区状态。</string>
+    <key>Privacy - AppleEvents Sending Usage Description</key>
+    <string>工作区恢复工具需要通过 AppleScript 与 Finder、浏览器和其他应用交互，以保存和恢复窗口状态。</string>
+</dict>
+</plist>
