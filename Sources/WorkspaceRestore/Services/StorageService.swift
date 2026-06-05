@@ -57,10 +57,8 @@ class StorageService {
     }
 }
 
-class SettingsService {
+class SettingsService: ObservableObject {
     static let shared = SettingsService()
-    
-    private init() {}
     
     @Published var autoSaveEnabled: Bool {
         didSet { UserDefaults.standard.set(autoSaveEnabled, forKey: "autoSaveEnabled") }
@@ -82,7 +80,7 @@ class SettingsService {
         didSet { UserDefaults.standard.set(launchAtLogin, forKey: "launchAtLogin") }
     }
     
-    init() {
+    private init() {
         let defaults = UserDefaults.standard
         self.autoSaveEnabled = defaults.object(forKey: "autoSaveEnabled") as? Bool ?? false
         self.autoSaveInterval = defaults.object(forKey: "autoSaveInterval") as? TimeInterval ?? 300
