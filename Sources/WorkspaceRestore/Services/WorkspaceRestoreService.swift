@@ -24,7 +24,7 @@ class WorkspaceRestoreService {
         
         if let appURL = workspace.urlForApplication(withBundleIdentifier: app.bundleIdentifier) {
             if !isAppRunning(bundleID: app.bundleIdentifier) {
-                try workspace.openApplication(at: appURL, configuration: .init())
+                try await workspace.openApplication(at: appURL, configuration: .init())
                 try await Task.sleep(nanoseconds: 1_000_000_000)
             }
             
