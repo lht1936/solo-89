@@ -36,6 +36,7 @@ struct WorkspaceRestoreApp: App {
     }
 }
 
+@MainActor
 class AppDelegate: NSObject, NSApplicationDelegate {
     var statusItem: NSStatusItem?
     weak var workspaceManager: WorkspaceManager?
